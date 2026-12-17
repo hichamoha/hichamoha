@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 # Hicham Mohamad (`hichamoha`)
 
-AI/ML, Robotics & Automation Engineer and Senior Project Manager based in Rho (Milan), Italy. M.Sc. in Electrical Engineering (Control & Automation) with graduate specialization in Machine Learning from Lund University (LTH).
+AI/ML, Robotics & Automation Engineer and Senior Project Manager. M.Sc. in Electrical Engineering (Control & Automation) with graduate specialization in Machine Learning from Lund University (LTH).
 
 ## Core Tech Stack
 
