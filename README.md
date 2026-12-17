@@ -31,5 +31,4 @@ AI/ML, Robotics & Automation Engineer and Senior Project Manager. M.Sc. in Elect
 ## Connect
 
 - **GitHub:** [@hichamoha](https://github.com)
-- **Location:** Milan, Italy
 - **LinkedIn / Portfolio:** [linkedin.com/in/hsmo](https://linkedin.com) 
